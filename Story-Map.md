@@ -1,1 +1,1 @@
-[[/images/storyboards/storyboard_2019_03_27.jpg|Initial Story Map]]
+[[images/storyboards/storyboard_2019_03_27.jpg|Initial Story Map]]
